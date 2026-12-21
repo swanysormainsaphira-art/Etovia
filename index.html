@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>Etovia réservation de pros</title>
+<meta name="claude:search" content="Plateforme française de réservation de prestataires de services, dans l'esprit de Doctolib pour tous les métiers. On cherche un professionnel par métier et ville, on réserve un créneau, on demande un devis, on laisse un avis. Espaces client, professionnel et administrateur. Version d'essai avec exemples fictifs. Style blanc cassé, violet et lavande.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Trouvez un professionnel près de chez vous et réservez en ligne.">
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<a class="skip" href="#main" data-a="skip">Aller au contenu</a>
+<div id="trial" hidden></div>
+<header id="top"></header>
+<main id="main" tabindex="-1">
+  <section class="boot"><div class="mini-facade" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+  <h1>Tous les pros, un seul rendez-vous.</h1><p id="boot-msg" role="status">Ouverture…</p><progress id="boot-bar" max="100" value="3"></progress></section>
+</main>
+<footer id="foot"></footer>
+<nav id="tabs" aria-label="Navigation principale"></nav>
+<dialog id="sheet" aria-labelledby="sheet-title"></dialog>
+<div id="toast" role="status" aria-live="polite"></div>
+<script type="module" src="app.js"></script>
+</body>
+</html>
